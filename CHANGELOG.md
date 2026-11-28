@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- Minimum Python is now 3.11 (`requires-python = ">=3.11"`); CI tests 3.11 and 3.12.
+  Python 3.10 reached end of life in October 2026, and the pinned environment in
+  `requirements_dev.txt` already needs 3.11+ (pillow 13, tornado 6.6, soupsieve 4).
+
 ## [2.0.0] - 2026-09-27
 
 Research-grade release. The project moves from a teaching portfolio to a
