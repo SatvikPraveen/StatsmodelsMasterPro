@@ -34,7 +34,7 @@ with col2:
     st.success("🧪 110+ pytest tests validated against known DGPs")
 with col3:
     st.info("📦 17 synthetic datasets with hash manifest")
-    st.warning("🔁 CI on Python 3.10–3.12 with parameter-recovery gate")
+    st.warning("🔁 CI on Python 3.11–3.12 with parameter-recovery gate")
 
 # --- Dataset Peek
 st.markdown("---")

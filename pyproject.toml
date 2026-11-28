@@ -9,14 +9,13 @@ description = "Research-grade statistical modeling, inference, and validation to
 readme = "README.md"
 license = { text = "GPL-3.0-or-later" }
 authors = [{ name = "Satvik Praveen", email = "satvikpraveen707@gmail.com" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 keywords = ["statistics", "statsmodels", "inference", "causal-inference", "bootstrap", "monte-carlo", "reproducibility"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Science/Research",
     "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Topic :: Scientific/Engineering :: Mathematics",

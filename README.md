@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/SatvikPraveen/StatsmodelsMasterPro/actions/workflows/ci.yml/badge.svg)](https://github.com/SatvikPraveen/StatsmodelsMasterPro/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-darkgreen.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-darkgreen.svg)](https://www.python.org/)
 [![Statsmodels](https://img.shields.io/badge/Statsmodels-0.14%2B-brightgreen.svg)](https://www.statsmodels.org/)
 [![Tests](https://img.shields.io/badge/tests-147%20pytest-success.svg)](./tests)
 [![Streamlit](https://img.shields.io/badge/Streamlit-29%20pages-blueviolet.svg)](https://streamlit.io/)
@@ -24,7 +24,7 @@ primary references, and the whole thing is exercised through 29 Streamlit pages 
 | Layer | Contents |
 |---|---|
 | **`utils/` library** (12 modules) | Bootstrap & permutation inference, robust SEs, effect sizes, causal inference (IPW, matching, DiD, 2SLS, RD, E-values), mediation/moderation, ADEMP Monte Carlo framework with MCSE, model selection, time-series evaluation, survival, power, diagnostics battery, publication reporting |
-| **Validation** | 147 pytest tests (parameter recovery on simulated DGPs, coverage checks, headless dashboard tests), CI on Python 3.10–3.12, `scripts/parameter_recovery.py` gate |
+| **Validation** | 147 pytest tests (parameter recovery on simulated DGPs, coverage checks, headless dashboard tests), CI on Python 3.11–3.12, `scripts/parameter_recovery.py` gate |
 | **Reproducibility** | `synthetic_data/dgp_registry.py` (true parameters for 17 datasets), `MANIFEST.json` hashes, byte-for-byte regeneration check, generated `docs/DATA_DICTIONARY.md` |
 | **Interfaces** | 29 Streamlit pages, 13 Jupyter notebooks, 6 statsmodels-vs-scipy comparison notebooks, CLI/automation scripts, Docker |
 | **Docs** | [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) · [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) · [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md) · [`CHANGELOG.md`](CHANGELOG.md) · [`CITATION.cff`](CITATION.cff) |
@@ -209,7 +209,7 @@ StatsmodelsMasterPro/
 ├── exports/                   # Tables and plots produced by notebooks and validation scripts
 ├── docs/                      # METHODOLOGY, REPRODUCIBILITY, DATA_DICTIONARY
 ├── cheatsheets/               # statsmodels / Streamlit / Docker quick references
-├── .github/workflows/ci.yml   # lint, tests (3.10-3.12), manifest, dashboard, parameter recovery
+├── .github/workflows/ci.yml   # lint, tests (3.11-3.12), manifest, dashboard, parameter recovery
 ├── pyproject.toml             # packaging, extras, pytest/ruff/coverage config
 ├── Dockerfile, docker-compose.yml, entrypoint.sh
 └── CHANGELOG.md, CITATION.cff, CONTRIBUTING.md, CODE_OF_CONDUCT.md, LICENSE

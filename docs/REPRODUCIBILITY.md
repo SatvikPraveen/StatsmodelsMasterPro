@@ -57,7 +57,7 @@ GEE) are reported but excluded from the strict gate.
 `.github/workflows/ci.yml` runs on every push and pull request:
 
 1. `ruff check` on `utils`, `tests`, `scripts`, `synthetic_data`;
-2. `pytest` with coverage on Python 3.10, 3.11, and 3.12;
+2. `pytest` with coverage on Python 3.11 and 3.12;
 3. `scripts/verify_manifest.py`;
 4. `scripts/parameter_recovery.py --strict`, with the resulting tables uploaded as an artifact.
 
