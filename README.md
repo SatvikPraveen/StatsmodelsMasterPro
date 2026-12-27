@@ -245,3 +245,7 @@ coverage or size. If you use this project in research, please cite it using
 
 GNU General Public License v3.0. You are free to use, study, share, and modify this
 project under the terms of the GPLv3; contributions are licensed the same way.
+
+---
+
+If this was useful, a star helps others find it.
